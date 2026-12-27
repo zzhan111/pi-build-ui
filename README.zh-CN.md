@@ -17,7 +17,7 @@ pi-build-ui 借鉴 [Grok Build TUI](https://github.com/xai-org/grok-build) 的�
 ## 安装
 
 ```bash
-pi install npm:pi-build-ui
+pi install git:github.com/zzhan111/pi-build-ui
 ```
 
 然后 `/reload`，在 `/settings` 里选 `build` 主题（另带一个 `build-purple`）。

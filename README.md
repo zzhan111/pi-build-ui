@@ -17,7 +17,7 @@ pi-build-ui borrows the interaction ideas of [Grok Build's TUI](https://github.c
 ## Install
 
 ```bash
-pi install npm:pi-build-ui
+pi install git:github.com/zzhan111/pi-build-ui
 ```
 
 Then `/reload` and pick the `build` theme in `/settings` (a `build-purple` variant is included).
