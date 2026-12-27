@@ -1,0 +1,51 @@
+{
+  "name": "pi-build-ui",
+  "version": "0.1.0",
+  "description": "A compact pi TUI inspired by Grok Build's interaction: quick-action menu, block-by-block output browsing, full-text and diff reader, search, and quote-to-draft.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "tui",
+    "theme",
+    "keyboard",
+    "output",
+    "diff"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/build-ui.ts"
+    ],
+    "themes": [
+      "./themes"
+    ]
+  },
+  "files": [
+    "extensions",
+    "themes",
+    "docs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-vm-modules --experimental-transform-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test --test-timeout=180000 test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.5.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzhan111/pi-build-ui.git"
+  }
+}
